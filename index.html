@@ -293,6 +293,16 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);display:flex;
 
     <div class="grid">
       <article class="card">
+        <div class="meta"><span>Document AI</span></div>
+        <h3><span class="t" lang="en">Invoice document AI</span><span class="t" lang="fr">IA documentaire pour factures</span></h3>
+        <p class="t" lang="en">Reads scanned or photographed invoices: OCR, then LightGBM rankers pick each field with a calibrated confidence, business rules check that totals and dates add up, and doubtful documents go to a review dashboard. FastAPI service with live updates, Docker and an evaluation on layouts the model never saw.</p>
+        <p class="t" lang="fr">Lit des factures scannées ou photographiées : OCR, puis des rankers LightGBM choisissent chaque champ avec une confiance calibrée, des règles métier vérifient totaux et dates, et les documents douteux passent par un tableau de bord de revue. Service FastAPI temps réel, Docker et évaluation sur des mises en page jamais vues.</p>
+        <p class="result t" lang="en"><em>99%</em> field accuracy on unseen layouts; 76% of invoices approved with no review, at 99.3% accuracy.</p>
+        <p class="result t" lang="fr">Précision par champ de <em>99 %</em> sur des mises en page inédites ; 76 % des factures validées sans revue, avec 99,3 % de précision.</p>
+        <ul class="tags"><li>RapidOCR</li><li>LightGBM</li><li>FastAPI</li><li>SQLite</li><li>Prometheus</li><li>Docker</li></ul>
+        <div class="plinks"><a href="https://github.com/HAYTHAMEL-HARRAQ/document-ai-platform" rel="noopener">GitHub</a></div>
+      </article>
+      <article class="card">
         <div class="meta"><span>Data engineering</span></div>
         <h3><span class="t" lang="en">Schema-drift ingestion engine</span><span class="t" lang="fr">Moteur d'ingestion résistant aux dérives de schéma</span></h3>
         <p class="t" lang="en">Keeps loading data when sources change: reads CSV, JSON, logs, PDFs and scans, detects renamed or retyped fields, maps each field to a data contract with a confidence score, quarantines the rest and writes the SQL and dbt migration for review.</p>
